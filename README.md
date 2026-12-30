@@ -18,7 +18,7 @@ Excel only: Power Query, Data Model and DAX on the public Olist Brazilian datase
 Star schema with a Calendar table, 19 DAX measures, 4 pages with synced slicers and navigation.
 
 ## Dashboard
-![](Olist_Ecommerce_Dashboard-1.jpg)
-![](Olist_Ecommerce_Dashboard-2.jpg)
-![](Olist_Ecommerce_Dashboard-3.jpg)
-![](Olist_Ecommerce_Dashboard-4.jpg)
+![](Olist_Ecommerce_Dashboard-1.png)
+![](Olist_Ecommerce_Dashboard-2.png)
+![](Olist_Ecommerce_Dashboard-3.png)
+![](Olist_Ecommerce_Dashboard-4.png)
